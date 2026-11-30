@@ -1,0 +1,36 @@
+@font-face {
+  font-family: Iransans;
+  src: url('/public/fonts/IRANSans.woff2');
+  display: swap;
+}
+
+html {
+  font-family: Iransans, sans-serif;
+  font-size: calc(15rem / 16);
+  line-height: 20px;
+  font-weight: 400;
+}
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+body {
+  background-color: rgb(74, 74, 74);
+  display: flex;
+  justify-content: center;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(175, 178, 180);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
